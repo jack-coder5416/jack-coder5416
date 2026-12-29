@@ -114,3 +114,93 @@ flowchart LR
     C -->|PII Found| F[Redact]
     C -->|Violation| G[Block]
     D & E & F & G --> H[(Auditable Tenant-Scoped Log)]
+```
+
+Brings tenant isolation, API-key lifecycle management, configurable policies, request monitoring, and explainable decision paths into one deployable workspace.
+
+</details>
+
+---
+
+## Chapter 3 · Recent Builds & Open-Source Stories
+
+| Project | The Story | Link |
+| :--- | :--- | :--- |
+| **Clinical Evidence Assistant** | Citation-grounded research assistant built to keep every answer tied to verifiable sources via hybrid retrieval and reranking. | [View Repo](https://github.com/jack-coder5416/clinical_evidence_assistant) |
+| **AI Travel Planner (Multi-Agent)** | Sequential **CrewAI** pipeline (`City Selection → Local Expert → Concierge`) powered by Serper API, OpenRouter, DeepSeek & Streamlit. | [View Repo](https://github.com/jack-coder5416/travel_planner) |
+| **CoderForces Decoded (`CF_Tracker`)** | Live Codeforces problem browser with rating, tag, and difficulty filters built with React, TypeScript & Tailwind CSS. | [View Repo](https://github.com/jack-coder5416/CF_Tracker) |
+| **Class_Attendee** | Automated real-time classroom attendance pairing OpenCV face recognition with a Django backend. | [View Repo](https://github.com/jack-coder5416/Class_Attendee) |
+| **SpeechToText** | Zero-backend browser voice transcription tool using the Web Speech API and React with instant copy-to-clipboard. | [View Repo](https://github.com/jack-coder5416/SpeechToText) |
+
+<details>
+<summary><strong>Explore more experiments</strong></summary>
+<br />
+
+Across mobile apps, web interfaces, and AI-assisted workflows, every build starts with one question: **how do I make this simpler to use, more dependable, or genuinely useful?** Browse all 50+ repositories on my [GitHub Repositories tab](https://github.com/jack-coder5416?tab=repositories).
+
+</details>
+
+---
+
+## Chapter 4 · Credentials, Wins & Arsenal
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Certifications
+- **Microsoft Certified:** Azure AI Engineer Associate (`AI-102`)
+- **Microsoft Certified:** Azure AI Fundamentals (`AI-900`)
+- **AWS Certified:** Solutions Architect — Associate
+
+</td>
+<td width="50%" valign="top">
+
+### Wins & Milestones
+- **Smart India Hackathon 2022** — National Winner
+- **TCS AI Friday Hackathon** — National Runner-Up
+- **Meta Global Hackathon** — Global Rank 406 · Asia 180
+- **VOSAP '22 International** — 3rd Prize
+- **1,500+ coding problems** solved across platforms
+
+</td>
+</tr>
+</table>
+
+### Toolkit
+
+**AI & LLM Systems**  
+![LLaMA 3](https://img.shields.io/badge/LLaMA_3-334155?style=flat-square) ![Gemma](https://img.shields.io/badge/Gemma-334155?style=flat-square) ![LlamaGuard](https://img.shields.io/badge/LlamaGuard-334155?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-334155?style=flat-square&logo=qdrant&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-334155?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-334155?style=flat-square&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-334155?style=flat-square) ![Hybrid RAG](https://img.shields.io/badge/Hybrid_RAG-334155?style=flat-square)
+
+**Backend & APIs**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/Django%2FDRF-092E20?style=flat-square&logo=django&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-334155?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Azure AD](https://img.shields.io/badge/Azure_AD-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![AsyncIO](https://img.shields.io/badge/AsyncIO-334155?style=flat-square)
+
+**Frontend & UI**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Ant Design](https://img.shields.io/badge/Ant_Design-1677FF?style=flat-square&logo=antdesign&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Flux](https://img.shields.io/badge/Flux-334155?style=flat-square)
+
+**Cloud & DevTools**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nutanix](https://img.shields.io/badge/Nutanix-334155?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+---
+
+## Epilogue · Live GitHub Telemetry & Connect
+
+<div align="center">
+
+<a href="https://github.com/jack-coder5416"><img height="170" src="https://github-readme-stats.vercel.app/api?username=jack-coder5416&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Jatin's GitHub stats" /></a>
+<a href="https://github.com/jack-coder5416?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jack-coder5416&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages in Jatin's public repositories" /></a>
+
+<br /><br />
+
+<a href="https://github.com/jack-coder5416"><img src="https://streak-stats.demolab.com?user=jack-coder5416&theme=tokyonight&hide_border=true&background=0d1117" alt="Jatin's GitHub contribution streak" /></a>
+
+<br /><br />
+
+### Have a GenAI or RAG architecture question, a collaboration in mind, or a product to build?
+
+Always glad to talk through system design, compare notes on responsible AI, or help ship something meaningful.  
+**[Send an Email](mailto:paljatin479@gmail.com)** · **[Connect on LinkedIn](https://www.linkedin.com/in/jatin-pal-a9237320a)** · **[Visit Portfolio](https://my-portfolio-flax-eight.vercel.app/)**
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:312e81,100:0f172a&height=100&section=footer" alt="Footer wave" />
